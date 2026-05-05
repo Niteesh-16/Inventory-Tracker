@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="InventoryTracker.API/InventoryTracker.API.csproj" />
+  <Project Path="InventoryTracker.Application/InventoryTracker.Application.csproj" />
+  <Project Path="InventoryTracker.Domain/InventoryTracker.Domain.csproj" />
+  <Project Path="InventoryTracker.Infrastructure/InventoryTracker.Infrastructure.csproj" />
+  <Project Path="InventoryTracker.Service.Tests/InventoryTracker.Tests.csproj" Id="c3640385-503a-4a3d-b357-1e7dc00e68cc" />
+</Solution>
